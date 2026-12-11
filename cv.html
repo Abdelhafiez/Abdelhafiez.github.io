@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ahmed Abdelhafiez · CV</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112..125,600..800&family=Public+Sans:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 11mm 13mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Public Sans", sans-serif; font-size: 8.8pt; line-height: 1.38; color: #14213D; }
+  a { color: #2B59C3; text-decoration: none; }
+  h1, h2, h3 { font-family: "Archivo", sans-serif; font-stretch: 112%; margin: 0; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2px solid #14213D; padding-bottom: 3mm; }
+  h1 { font-size: 24pt; font-weight: 800; font-stretch: 125%; line-height: 1; }
+  .title { margin: 1.5mm 0 0; font-family: "Archivo"; font-weight: 600; font-size: 11pt; color: #56667B; }
+  .links { text-align: right; font-size: 8.5pt; line-height: 1.55; }
+  h2 { font-size: 10.5pt; font-weight: 700; margin: 3.6mm 0 1.2mm; color: #2B59C3; }
+  .summary { margin: 3mm 0 0; }
+  .item { margin-bottom: 2.4mm; break-inside: avoid; }
+  .item-head { display: flex; justify-content: space-between; gap: 4mm; }
+  h3 { font-size: 9.5pt; font-weight: 700; }
+  .when { color: #56667B; white-space: nowrap; font-size: 8.5pt; }
+  .item p { margin: 0.6mm 0 0; }
+  .item ul { margin: 0.6mm 0 0; padding-left: 4mm; }
+  .item li { margin: 0; }
+  .stack { color: #56667B; font-size: 8.3pt; margin-top: 0.6mm !important; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 7mm; }
+  .plain { margin: 0; padding-left: 4mm; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Ahmed Abdelhafiez</h1>
+    <p class="title">Software Engineer · Alexandria, Egypt</p>
+  </div>
+  <div class="links">
+    <a href="https://abdelhafiez.github.io">abdelhafiez.github.io</a><br>
+    <a href="https://www.linkedin.com/in/ahmed-abdelhafiez-9aa856119">linkedin.com/in/ahmed-abdelhafiez-9aa856119</a><br>
+    <a href="https://github.com/Abdelhafiez">github.com/Abdelhafiez</a><br>
+    <a href="https://codeforces.com/profile/abdelhafiez8080">codeforces.com/profile/abdelhafiez8080</a>
+  </div>
+</header>
+
+<p class="summary">Software engineer building products since 2017: Ruby on Rails microservices, SaaS platforms with web and mobile apps, and AI agents in production. Background in competitive programming (ACM ICPC) and robot soccer (RoboCup 2016 World Finals). I work daily with coding agents such as Claude Code and Codex, setting the plan and reviewing every change.</p>
+
+<h2>Experience</h2>
+
+<div class="item">
+  <div class="item-head"><h3>Software Engineer, TrianglZ, Alexandria</h3><span class="when">Nov 2020 – present</span></div>
+  <ul>
+    <li><strong>Yoram</strong> (Mar 2026 – present): SaaS product for event staffing companies to manage workforce, track attendance in real time and automate timesheets. Four portals: admin, company and client web portals, plus a user app for iOS and Android. <a href="https://yoram.sa">yoram.sa</a></li>
+    <li><strong>QC Agent</strong> (Jan – Feb 2026): with the QC team, built an agent that takes user-story data through to a list of test cases using Gemini models; responsible for shipping it as a live agent on AWS EC2.</li>
+    <li><strong>Documentation platform</strong> (Oct – Nov 2025): in-house platform keeping every project's docs in one place as a single source of truth.</li>
+    <li><strong>Flipp flyer pipeline</strong> (2021 – 2025): worked on 10 Ruby on Rails microservices covering the flyer pipeline end to end: retrieving flyers from merchant websites and generating them from stored files; extracting item names, prices, descriptions, offers and images; and passing the data to the services that build the final output. Image tools and LLM services on AWS Lambda extract and resize item images. Services communicate over REST and Kafka; moved from AWS ECS to Kubernetes. <a href="https://flipp.com">flipp.com</a></li>
+  </ul>
+  <p class="stack">Ruby on Rails, React, Kotlin, Swift, Kafka, REST, AWS (ECS, Lambda, EC2), Kubernetes, Gemini, LLMs</p>
+</div>
+
+<div class="item">
+  <div class="item-head"><h3>Java Developer, Poet GmbH, Alexandria</h3><span class="when">2017 – 2020</span></div>
+  <ul>
+    <li><strong>GTS, Global Traceability System</strong>: global platform for tracing timber products through the supply chain. Implemented change requests, fixed bugs and integrated external APIs. <a href="https://www.global-traceability.com/en/">global-traceability.com</a></li>
+    <li>Small projects for German clients, including a shopping system in React and TypeScript.</li>
+  </ul>
+  <p class="stack">Java EE, Spring, React, TypeScript</p>
+</div>
+
+<h2>Selected personal projects</h2>
+<div class="item">
+  <div class="item-head"><h3>Tawaqo3: football match predictions</h3></div>
+  <p>Predicts Premier League outcomes with a weekly-refit statistical model plus an AI layer for injuries and lineups, and tracks accuracy against real results. Next.js, NestJS, TypeScript, Python, PostgreSQL, Redis, BullMQ.</p>
+</div>
+<div class="item">
+  <div class="item-head"><h3>Tanaghom: physical therapy clinic app</h3></div>
+  <p>Offline desktop app for a real clinic: patient files, session notes and daily follow-ups for three doctors, with an encrypted database and a Windows installer. Electron, React, TypeScript, SQLite.</p>
+</div>
+<div class="item">
+  <div class="item-head"><h3>HR System</h3></div>
+  <p>Employees, attendance, overtime, leave with multi-level approval, and payroll, with role-based access. Ruby on Rails 7, PostgreSQL.</p>
+</div>
+
+<div class="cols">
+  <div>
+    <h2>Competitive programming</h2>
+    <ul class="plain">
+      <li>500+ problems solved; Codeforces peak: Specialist (1413)</li>
+      <li>ACM Egyptian Collegiate Programming Contest, 4 times; best 12th place (2015)</li>
+      <li>ACM ICPC volunteer since 2015</li>
+      <li>RoboCup 2016 World Finals, Leipzig (LeftEagle, 2D simulation): statistical defense algorithm in a 100,000+ line C++ codebase</li>
+    </ul>
+    <h2>Algorithms</h2>
+    <p style="margin:0">BFS, DFS, greedy, binary search, dynamic programming, disjoint set, Dijkstra, Bellman-Ford, Floyd-Warshall</p>
+  </div>
+  <div>
+    <h2>AI-assisted development</h2>
+    <p style="margin:0">Claude Code, Codex, multi-agent workflows, Claude skills, Matt Pocock's skills, MCP servers and internal context MCPs, VS Code</p>
+    <h2>Education</h2>
+    <p style="margin:0"><strong>B.Sc. Computer Engineering</strong>, Arab Academy for Science, Technology and Maritime Transport, 2011 – 2016. GPA 3.46 / 4.0</p>
+    <h2>Certificates</h2>
+    <p style="margin:0">Claude Code in Action, Anthropic (2026) · Hackathon 2025, TrianglZ</p>
+    <h2>Languages</h2>
+    <p style="margin:0">Arabic (native), English</p>
+  </div>
+</div>
+</body>
+</html>
