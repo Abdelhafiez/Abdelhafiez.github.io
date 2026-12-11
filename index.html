@@ -112,8 +112,15 @@
             <li>Pass that data on to the services that build the final output and display it to shoppers</li>
           </ul>
           <p>Image tools and LLM services running on AWS Lambda extract and resize the item images. The services talk to each other over REST and Kafka, and ran on AWS ECS before moving to Kubernetes clusters.</p>
+          <p>Key epics I worked on:</p>
+          <ul class="pipeline">
+            <li><strong>Wishabi A/B testing:</strong> worked on Wishabi, an experimentation service forked from the open-source Wasabi A/B testing platform (Java), and added a new service with a wizard that lets operations teams create A/B experiments themselves</li>
+            <li><strong>Elastic Beanstalk platform upgrade:</strong> moved two services (app and worker) from a deprecated Elastic Beanstalk platform to the latest Amazon Linux image, adapting them to its different file system and structure</li>
+            <li><strong>ECS to Kubernetes:</strong> migrated around 8 services from ECS clusters to Kubernetes</li>
+            <li><strong>Legacy upgrade:</strong> upgraded legacy code from Ruby 2.6 and Rails 5 to the latest Ruby and Rails versions</li>
+          </ul>
           <ul class="stack" aria-label="Built with">
-            <li>Ruby on Rails</li><li>Microservices</li><li>Kafka</li><li>REST</li><li>AWS ECS</li><li>Kubernetes</li><li>AWS Lambda</li><li>LLMs</li>
+            <li>Ruby on Rails</li><li>Java</li><li>Microservices</li><li>Kafka</li><li>REST</li><li>AWS ECS</li><li>Elastic Beanstalk</li><li>Kubernetes</li><li>AWS Lambda</li><li>LLMs</li><li>A/B testing</li>
           </ul>
           <p class="project-link"><a href="https://flipp.com/">Visit flipp.com</a></p>
         </div>
