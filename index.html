@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ahmed Abdelhafiez · Software Engineer</title>
+  <meta name="description" content="Ahmed Abdelhafiez, software engineer in Alexandria, Egypt. Full-stack products with Rails, NestJS, React, Next.js and Electron.">
+  <meta property="og:title" content="Ahmed Abdelhafiez, Software Engineer">
+  <meta property="og:description" content="Full-stack products, from Rails and NestJS backends to React, Next.js and Electron apps.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2314213D'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23EEF2F5'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112..125,500..800&family=Public+Sans:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="mark" href="#top">Ahmed Abdelhafiez</a>
+    <nav aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#cp">Problem solving</a>
+      <a href="#path">Path</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-text">
+        <h1>Ahmed<br>Abdelhafiez</h1>
+        <p class="role">Software engineer in Alexandria, Egypt</p>
+        <p class="lede">I build full-stack products end to end, from Rails and NestJS backends to React, Next.js and Electron apps, and lately AI-assisted systems. I started out in competitive programming and robot soccer, and I still enjoy a problem that needs a good algorithm.</p>
+        <p class="hero-links">
+          <a class="button" href="https://www.linkedin.com/in/ahmed-abdelhafiez-9aa856119" rel="me">LinkedIn</a>
+          <a class="button ghost" href="https://github.com/Abdelhafiez" rel="me">GitHub</a>
+        </p>
+      </div>
+      <figure class="pitch">
+        <canvas id="pitch" aria-label="Animated top-down football pitch: a blue team passes the ball while a red team defends" role="img"></canvas>
+        <figcaption>A tiny 2D soccer simulation, for the RoboCup team that reached the 2016 World Finals.</figcaption>
+      </figure>
+    </section>
+
+    <section class="work" id="work" aria-labelledby="work-title">
+      <h2 id="work-title">Selected work</h2>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>Tawaqo3 <span lang="ar">توقّع</span></h3>
+          <p class="kind">Football match predictions</p>
+        </div>
+        <div class="project-body">
+          <p>Predicts Premier League matches: win, draw or loss, both teams to score, over 2.5 goals and likely scorelines, each with a short plain-language reason. A statistical model, refit every week on new results, sets the base odds; an AI layer adjusts them for injuries, lineups and fixture congestion. Every prediction is settled against the real result to track accuracy. For entertainment only, never betting.</p>
+          <ul class="stack" aria-label="Built with">
+            <li>Next.js</li><li>NestJS</li><li>TypeScript</li><li>Python</li><li>PostgreSQL</li><li>Redis</li><li>BullMQ</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>Tanaghom</h3>
+          <p class="kind">Physical therapy clinic app</p>
+        </div>
+        <div class="project-body">
+          <p>An offline desktop app built for a real physical therapy clinic, where three doctors manage patient files, write session notes and keep up with daily follow-ups. The database is encrypted, it works with no internet connection, and it ships as a Windows installer. The code is private because it holds a client's workflow.</p>
+          <ul class="stack" aria-label="Built with">
+            <li>Electron</li><li>React</li><li>TypeScript</li><li>SQLite</li><li>Playwright</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>HR System</h3>
+          <p class="kind">Human resources management</p>
+        </div>
+        <div class="project-body">
+          <p>Covers the whole employee lifecycle: departments and positions, daily attendance and overtime, leave requests with multi-level approval and balance tracking, and payroll. What each person can see depends on their role: admin, HR or employee.</p>
+          <ul class="stack" aria-label="Built with">
+            <li>Ruby on Rails 7</li><li>PostgreSQL</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>GTS</h3>
+          <p class="kind">Global Traceability System, at Poet GmbH</p>
+        </div>
+        <div class="project-body">
+          <p>A global platform for tracing timber products through the supply chain. I joined the team in 2017 and worked on the Java EE and Spring backend: implementing change requests, fixing bugs and integrating external APIs.</p>
+          <ul class="stack" aria-label="Built with">
+            <li>Java EE</li><li>Spring</li>
+          </ul>
+          <p class="project-link"><a href="https://www.global-traceability.com/en/">Visit global-traceability.com</a></p>
+        </div>
+      </article>
+
+      <h3 class="minor-title">Smaller projects</h3>
+      <ul class="minor">
+        <li><strong>Online shop</strong> A shopping system for a German client, one of several small client projects at Poet GmbH. <span>React, TypeScript</span></li>
+        <li><strong>Shift Booking</strong> A REST API for booking shifts and events, with tests. <span>NestJS, TypeScript</span></li>
+        <li><strong>Store</strong> An online store with products, user accounts and email subscribers. <span>Rails</span></li>
+        <li><strong>Songs API</strong> and <strong>Authentication API</strong> Two focused REST services. <span>Rails</span></li>
+        <li><strong>Blazor Sample</strong> A web app with server-rendered components. <span>.NET Blazor</span></li>
+      </ul>
+    </section>
+
+    <section class="cp" id="cp" aria-labelledby="cp-title">
+      <h2 id="cp-title">Competitive programming</h2>
+      <div class="cp-grid">
+        <p class="cp-count"><strong>500+</strong> problems solved across online judges</p>
+        <div>
+          <p>I competed in ACM ICPC contests throughout university and still keep my problem-solving sharp on online judges. On Codeforces I peaked at Specialist (rating 1413). That practice is where I learned to pick the right algorithm and data structure, and to prove an approach is fast enough before writing it.</p>
+          <ul class="stack algos" aria-label="Algorithms I use">
+            <li>Breadth-first search</li><li>Depth-first search</li><li>Greedy</li><li>Binary search</li><li>Dynamic programming</li><li>Disjoint set (union-find)</li><li>Dijkstra's shortest path</li><li>Bellman-Ford</li><li>Floyd-Warshall</li>
+          </ul>
+          <p class="hero-links">
+            <a class="button ghost" href="https://codeforces.com/profile/abdelhafiez8080">Codeforces</a>
+            <a class="button ghost" href="https://leetcode.com/u/ahmed_abdelhafiez/">LeetCode</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="path" id="path" aria-labelledby="path-title">
+      <h2 id="path-title">How I got here</h2>
+      <ol class="timeline">
+        <li>
+          <time>2011–2016</time>
+          <div>
+            <h3>Computer Engineering, Arab Academy for Science, Technology and Maritime Transport</h3>
+            <p>Graduated with a GPA of 3.46 out of 4.0. Spent most free hours at the Regional Informatics Center on ACM ICPC and RoboCup.</p>
+          </div>
+        </li>
+        <li>
+          <time>2013–2015</time>
+          <div>
+            <h3>ACM Egyptian Collegiate Programming Contest</h3>
+            <p>Competed four times, with a best finish of 12th place in 2015. Have volunteered with ACM ICPC since 2015, helping organize the Arab Collegiate Programming Contest in Sharm El Sheikh.</p>
+          </div>
+        </li>
+        <li>
+          <time>2016</time>
+          <div>
+            <h3>RoboCup World Finals, Leipzig</h3>
+            <p>Qualified with the LeftEagle team for 2D soccer simulation. I wrote a defense algorithm based on statistical analysis in a C++ codebase of more than 100,000 lines.</p>
+          </div>
+        </li>
+        <li>
+          <time>2017–2020</time>
+          <div>
+            <h3>Java developer at Poet GmbH, Alexandria</h3>
+            <p>Worked on GTS, a global timber traceability system, with Java EE and Spring. Also built several small projects for German clients, including a shopping system in React and TypeScript.</p>
+          </div>
+        </li>
+        <li>
+          <time>2020–now</time>
+          <div>
+            <h3>Software engineer at TrianglZ</h3>
+            <p>Joined in November 2020 to work with the <a href="https://flipp.com/">Flipp</a> team on the indexing service, one of the microservices behind Flipp. Flipp lets shoppers browse weekly flyers and deals from more than 1,000 stores; the indexing service processes those merchant flyers so their deals can be found. Hackathon 2025 participant.</p>
+          </div>
+        </li>
+      </ol>
+
+      <h3 class="minor-title">Certificates</h3>
+      <ul class="minor">
+        <li><strong>Claude Code in Action</strong> Anthropic, 2026</li>
+        <li><strong>Hackathon 2025</strong> TrianglZ, 2025</li>
+      </ul>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Get in touch</h2>
+      <p>The quickest way to reach me is a message on LinkedIn.</p>
+      <p class="hero-links">
+        <a class="button" href="https://www.linkedin.com/in/ahmed-abdelhafiez-9aa856119" rel="me">Message me on LinkedIn</a>
+        <a class="button ghost" href="https://github.com/Abdelhafiez" rel="me">See my GitHub</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Ahmed Abdelhafiez, Alexandria, Egypt</p>
+  </footer>
+
+  <script src="pitch.js" defer></script>
+</body>
+</html>
