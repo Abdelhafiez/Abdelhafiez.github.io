@@ -189,6 +189,17 @@ main h2 {
 .cp-grid .hero-links { margin-top: 1.5rem; }
 @media (max-width: 820px) { .cp-grid { grid-template-columns: 1fr; } }
 
+/* AI workflow */
+.ai-intro { margin: 0; font-family: var(--display); font-weight: 600; font-size: 1.25rem; line-height: 1.35; max-width: 22ch; }
+.tool-groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 1.5rem 2rem;
+  margin-top: 1.75rem;
+}
+.tool-groups h3 { font-size: 0.9375rem; font-weight: 700; color: var(--muted); }
+.tool-groups .stack { margin-top: 0.6rem; }
+
 /* Timeline */
 .timeline { list-style: none; padding: 0; margin: 0; position: relative; }
 .timeline::before {
