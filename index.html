@@ -63,14 +63,21 @@
 
       <article class="project">
         <div class="project-head">
-          <h3>Flipp indexing service</h3>
+          <h3>Flipp flyer pipeline</h3>
           <p class="kind">Flyer processing at TrianglZ, 2021–2025</p>
         </div>
         <div class="project-body">
-          <p><a href="https://flipp.com/">Flipp</a> lets shoppers browse weekly flyers and deals from more than 1,000 stores. I worked on the indexing service, one of the microservices behind it, which takes merchant flyers and pulls out the images and items in them. Image tools and LLM services running on AWS Lambda extract and resize the item images. The services talk to each other over REST and Kafka, and ran on AWS ECS before moving to Kubernetes clusters.</p>
+          <p>Flipp lets shoppers browse weekly flyers and deals from more than 1,000 stores. I worked on a set of 10 microservices that make up its flyer pipeline, end to end:</p>
+          <ul class="pipeline">
+            <li>Retrieve flyers from merchant websites, and generate flyers from stored files</li>
+            <li>Extract each item's details: name, price, description, offer and sale terms, and images</li>
+            <li>Pass that data on to the services that build the final output and display it to shoppers</li>
+          </ul>
+          <p>Image tools and LLM services running on AWS Lambda extract and resize the item images. The services talk to each other over REST and Kafka, and ran on AWS ECS before moving to Kubernetes clusters.</p>
           <ul class="stack" aria-label="Built with">
             <li>Ruby on Rails</li><li>Microservices</li><li>Kafka</li><li>REST</li><li>AWS ECS</li><li>Kubernetes</li><li>AWS Lambda</li><li>LLMs</li>
           </ul>
+          <p class="project-link"><a href="https://flipp.com/">Visit flipp.com</a></p>
         </div>
       </article>
 
@@ -217,7 +224,7 @@
           <time>2020–now</time>
           <div>
             <h3>Software engineer at TrianglZ</h3>
-            <p>Joined in November 2020. From 2021 to 2025 I worked with the Flipp team on their flyer indexing service, a Ruby on Rails microservice that extracts images and items from merchant flyers. Since March 2026 I have been building Yoram, an event staffing management platform. Hackathon 2025 participant.</p>
+            <p>Joined in November 2020. From 2021 to 2025 I worked with the Flipp team on their flyer pipeline, 10 Ruby on Rails microservices that collect merchant flyers and extract their items, prices and images. Since March 2026 I have been building Yoram, an event staffing management platform. Hackathon 2025 participant.</p>
           </div>
         </li>
       </ol>

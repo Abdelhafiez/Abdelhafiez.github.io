@@ -143,6 +143,10 @@ main h2 {
 .project h3 span { font-family: var(--body); font-weight: 600; color: var(--muted); margin-inline-start: 0.35em; }
 .kind { margin: 0.35rem 0 0; color: var(--muted); }
 .project-body p { margin: 0; max-width: var(--measure); }
+.project-body p + p, .pipeline + p { margin-top: 0.9rem; }
+.pipeline { margin: 0.9rem 0 0; padding-left: 1.25rem; max-width: var(--measure); }
+.pipeline li { padding-left: 0.25rem; margin-bottom: 0.35rem; }
+.pipeline li::marker { color: var(--blue); }
 .project-body .project-link { margin-top: 1rem; font-weight: 600; }
 
 .stack {
