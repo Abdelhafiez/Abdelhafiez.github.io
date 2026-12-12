@@ -2,119 +2,170 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Ahmed Abdelhafiez">
 <title>Ahmed Abdelhafiez · CV</title>
 <link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@700;800&family=Sofia+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-  /* Same palette and type as style.css */
+  /* Same palette and type as style.css. Must print on one A4 page. */
   :root {
     --grass: #E6F4EA; --grass-light: #F0F9F2;
-    --green: #1B7A4A; --ink: #1F3A2C; --muted: #52695D; --line: #D5E5DA;
+    --green: #1B7A4A; --ink: #1F3A2C; --muted: #52695D; --line: #CFE1D5;
     --display: "Sofia Sans Extra Condensed", "Arial Narrow", sans-serif;
+    --indent: 4mm;
   }
   @page { size: A4; margin: 0; }
   * { box-sizing: border-box; }
   body {
-    margin: 0 auto; padding: 0 13mm 7mm; width: 210mm;
-    font-family: "Sofia Sans", sans-serif; font-size: 9.1pt; line-height: 1.37; color: var(--ink);
+    margin: 0 auto; padding: 0 14mm 7mm; width: 210mm;
+    font-family: "Sofia Sans", sans-serif; font-size: 9.2pt; line-height: 1.34; color: var(--ink);
     -webkit-print-color-adjust: exact; print-color-adjust: exact;
   }
+  h1, h2, h3, h4, p, ul, dl, dd { margin: 0; }
   a { color: var(--green); text-decoration: none; }
-  h1, h2, h3 { font-family: var(--display); font-weight: 800; line-height: 1.05; margin: 0; }
+
   header {
-    display: flex; justify-content: space-between; align-items: center;
-    margin: 0 -13mm; padding: 6mm 13mm 5mm;
+    margin: 0 -14mm; padding: 6mm 14mm 4.5mm;
     background: repeating-linear-gradient(90deg, var(--grass) 0 17.5mm, var(--grass-light) 17.5mm 35mm);
   }
-  h1 { font-size: 36pt; line-height: 0.95; color: var(--green); }
-  .title { margin: 1.5mm 0 0; font-weight: 700; font-size: 11.5pt; }
-  .links { text-align: right; font-size: 8.8pt; line-height: 1.42; font-variant-ligatures: none; }
-  h2 { font-size: 14pt; margin: 3.5mm 0 1mm; color: var(--green); }
-  .summary { margin: 3.5mm 0 0; }
-  .item { margin-bottom: 2.4mm; break-inside: avoid; }
-  .item-head { display: flex; justify-content: space-between; align-items: baseline; gap: 4mm; }
-  h3 { font-family: inherit; font-size: 10.5pt; font-weight: 700; line-height: 1.3; }
-  .when { color: var(--muted); white-space: nowrap; font-weight: 600; font-size: 9pt; }
-  .item p { margin: 0.6mm 0 0; }
-  .item ul { margin: 0.6mm 0 0; padding-left: 4mm; }
-  .item li { margin: 0 0 0.5mm; }
+  .name { display: flex; justify-content: space-between; align-items: baseline; }
+  h1 { font: 800 34pt/0.95 var(--display); color: var(--green); }
+  .title { font-weight: 700; font-size: 11.5pt; }
+  .links { display: flex; justify-content: space-between; margin-top: 2.5mm; font-size: 9pt; font-variant-ligatures: none; }
+
+  h2 {
+    font: 800 14pt/1 var(--display); color: var(--green);
+    margin: 3.6mm 0 1.6mm; padding-bottom: 0.8mm; border-bottom: 0.3mm solid var(--line);
+  }
+  .summary { margin-top: 3.4mm; }
+
+  /* Title on the left, dates on the right, at every level */
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 5mm; }
+  .when { color: var(--muted); white-space: nowrap; font-size: 8.8pt; font-variant-numeric: tabular-nums; }
+  h3 { font-size: 10.6pt; font-weight: 700; line-height: 1.3; }
+  h3 + .when { font-weight: 700; color: var(--ink); }
+  h4, .flat h3 { font-size: 9.4pt; font-weight: 700; }
+  h4 span, h3 span { font-weight: 400; }
+
+  .job + .job { margin-top: 2.4mm; }
+  .project { margin: 1.3mm 0 0 var(--indent); break-inside: avoid; }
+  .flat { margin-left: 0; }
+  .flat:first-of-type { margin-top: 0; }
+  ul { padding-left: 3.6mm; }
+  .job > ul { margin-left: var(--indent); }
+  li { padding-left: 0.4mm; margin-top: 0.3mm; }
   li::marker { color: var(--green); }
-  .stack { color: var(--muted); font-size: 8.8pt; margin-top: 0.6mm !important; }
-  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 8mm; margin-top: 3mm; border-top: 1px solid var(--line); }
-  .plain { margin: 0; padding-left: 4mm; }
+
+  .skills { display: grid; grid-template-columns: 31mm 1fr; gap: 0.5mm 0; }
+  dt { font-weight: 700; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 8mm; }
 </style>
 </head>
 <body>
 <header>
-  <div>
+  <div class="name">
     <h1>Ahmed Abdelhafiez</h1>
-    <p class="title">Software Engineer · Alexandria, Egypt</p>
+    <p class="title">Software Engineer, Alexandria, Egypt</p>
   </div>
-  <div class="links">
-    <a href="mailto:abdelhafiez8080@gmail.com">abdelhafiez8080@gmail.com</a><br>
-    <a href="https://abdelhafiez.github.io">abdelhafiez.github.io</a><br>
-    <a href="https://www.linkedin.com/in/ahmed-abdelhafiez-9aa856119">linkedin.com/in/ahmed-abdelhafiez-9aa856119</a><br>
-    <a href="https://github.com/Abdelhafiez">github.com/Abdelhafiez</a><br>
-    <a href="https://codeforces.com/profile/abdelhafiez8080">codeforces.com/profile/abdelhafiez8080</a>
-  </div>
+  <p class="links">
+    <a href="mailto:abdelhafiez8080@gmail.com">abdelhafiez8080@gmail.com</a>
+    <a href="https://abdelhafiez.github.io">abdelhafiez.github.io</a>
+    <a href="https://www.linkedin.com/in/ahmed-abdelhafiez-9aa856119">linkedin.com/in/ahmed-abdelhafiez-9aa856119</a>
+    <a href="https://github.com/Abdelhafiez">github.com/Abdelhafiez</a>
+  </p>
 </header>
 
-<p class="summary">Software engineer building products since 2017: Ruby on Rails microservices, SaaS platforms with web and mobile apps, and AI agents in production. Background in competitive programming (ACM ICPC) and robot soccer (RoboCup 2016 World Finals). I work daily with coding agents such as Claude Code and Codex, setting the plan and reviewing every change.</p>
+<main>
+<p class="summary">Software engineer building products since 2017: Ruby on Rails microservices, SaaS platforms with web and mobile apps, and AI agents in production. I work daily with coding agents such as Claude Code and Codex, setting the plan and reviewing every change. Background in competitive programming (ACM ICPC) and robot soccer (RoboCup 2016 World Finals).</p>
+
+<h2>Skills</h2>
+<dl class="skills">
+  <dt>Programming</dt><dd>Ruby, Java, TypeScript, Python, Kotlin, Swift, C++</dd>
+  <dt>Frameworks</dt><dd>Ruby on Rails, Spring, Java EE, React, Next.js, NestJS, Electron</dd>
+  <dt>Cloud and data</dt><dd>AWS (ECS, Lambda, EC2, SQS, Elastic Beanstalk), Kubernetes, Kafka, REST, PostgreSQL, SQLite, Redis, BullMQ</dd>
+  <dt>AI development</dt><dd>Claude Code, Codex, Gemini, LangChain, LangGraph, MCP servers, multi-agent workflows, Claude skills</dd>
+  <dt>Algorithms</dt><dd>BFS, DFS, Dijkstra, Bellman-Ford, Floyd-Warshall, dynamic programming, greedy, binary search, disjoint set</dd>
+  <dt>Languages</dt><dd>Arabic (native), English</dd>
+</dl>
 
 <h2>Experience</h2>
+<section class="job">
+  <div class="row"><h3>Software Engineer, TrianglZ <span>(Alexandria)</span></h3><span class="when">Nov 2020 – Present</span></div>
 
-<div class="item">
-  <div class="item-head"><h3>Software Engineer, TrianglZ, Alexandria</h3><span class="when">Nov 2020 – present</span></div>
-  <ul>
-    <li><strong>Yoram</strong> (Mar 2026 – present): SaaS for event staffing companies to manage workforce, track attendance in real time and automate timesheets, for thousands of users across Saudi Arabia. Admin, company and client web portals, plus an iOS and Android user app. Epics: move to a new domain, covering AWS infrastructure, domain and DNS management; codebase cleanup and closing security gaps from an OWASP-based audit; database query and system performance optimization. <a href="https://yoram.sa">yoram.sa</a></li>
-    <li><strong>QC Agent</strong> (Jan – Feb 2026): with the QC team, built an agent that takes user-story data through to a list of test cases using Gemini models; responsible for shipping it as a live agent on AWS EC2.</li>
-    <li><strong>Documentation platform</strong> (Oct – Nov 2025): in-house single source of truth for every project's docs. Compared in-house and third-party options on features and cost, then deployed it and onboarded teams across domains.</li>
-    <li><strong>Flipp flyer pipeline</strong> (2021 – 2025): worked on 10 Ruby on Rails microservices covering the flyer pipeline end to end, serving ~500 operations users behind a product used by millions of shoppers, with heavy load from large, complex flyers: retrieving flyers from merchant websites and generating them from stored files; extracting item names, prices, descriptions, offers and images; and passing the data to the services that build the final output. Image tools and LLM services on AWS Lambda extract and resize item images. Services communicate over REST and Kafka; moved from AWS ECS to Kubernetes. <a href="https://flipp.com">flipp.com</a>
-      <br>Epics: Wishabi A/B testing service (fork of Wasabi, Java) plus a new experiment-wizard service for operations; Elastic Beanstalk upgrade of two services to the latest Amazon Linux; migration of ~8 services from ECS to Kubernetes; move of all our services from AWS SQS to an event-driven architecture on Kafka; Ruby 2.6 / Rails 5 upgrade to the latest Ruby and Rails.</li>
-  </ul>
-  <p class="stack">Ruby on Rails, Java, React, Kotlin, Swift, Kafka, REST, AWS (ECS, Lambda, EC2, SQS, Elastic Beanstalk), Kubernetes, Gemini, LLMs</p>
-</div>
+  <div class="project">
+    <div class="row"><h4>Yoram <span>– event staffing SaaS, <a href="https://yoram.sa">yoram.sa</a></span></h4><span class="when">Mar 2026 – Present</span></div>
+    <ul>
+      <li>Workforce management, real-time attendance and automated timesheets for thousands of users across Saudi Arabia, through admin, company and client web portals plus an iOS and Android app.</li>
+      <li><strong>Domain move:</strong> switch to a new domain, covering AWS infrastructure, domain and DNS management.</li>
+      <li><strong>Security and performance:</strong> codebase cleanup, OWASP audit fixes, database query and system optimization.</li>
+    </ul>
+  </div>
 
-<div class="item">
-  <div class="item-head"><h3>Java Developer, Poet GmbH, Alexandria</h3><span class="when">2017 – 2020</span></div>
+  <div class="project">
+    <div class="row"><h4>QC Agent <span>– AI test-case generation</span></h4><span class="when">Jan 2026 – Feb 2026</span></div>
+    <ul>
+      <li>Built with the QC team: turns user stories into test cases using Gemini models. Responsible for shipping it live on AWS EC2.</li>
+    </ul>
+  </div>
+
+  <div class="project">
+    <div class="row"><h4>Documentation platform <span>– single source of truth for every project's docs</span></h4><span class="when">Oct 2025 – Nov 2025</span></div>
+    <ul>
+      <li>Compared in-house and third-party options on features and cost, then deployed it and onboarded teams across domains.</li>
+    </ul>
+  </div>
+
+  <div class="project">
+    <div class="row"><h4>Flipp <span>– retail flyer pipeline, <a href="https://flipp.com">flipp.com</a></span></h4><span class="when">2021 – 2025</span></div>
+    <ul>
+      <li>Worked on 10 Rails microservices, end to end, for ~500 operations users behind a product used by millions of shoppers.</li>
+      <li>Extracted item names, prices, offers and images from large flyers with image tools and LLM services on AWS Lambda.</li>
+      <li><strong>Event-driven architecture:</strong> moved all our services from AWS SQS to Kafka.</li>
+      <li><strong>Platform migrations:</strong> ~8 services from AWS ECS to Kubernetes; two Elastic Beanstalk services to the latest Amazon Linux; Ruby 2.6 and Rails 5 to the latest versions.</li>
+      <li><strong>A/B testing:</strong> Wishabi service (fork of Wasabi, Java) and a new experiment-wizard service for operations.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="job">
+  <div class="row"><h3>Java Developer, Poet GmbH <span>(Alexandria)</span></h3><span class="when">2017 – 2020</span></div>
   <ul>
-    <li><strong>GTS, Global Traceability System</strong>: global platform for tracing timber products through the supply chain, used by ~500 client companies and 2,000+ users. Implemented change requests, fixed bugs and integrated external APIs. <a href="https://www.global-traceability.com/en/">global-traceability.com</a></li>
+    <li><strong>Global Traceability System:</strong> platform tracing timber products through the supply chain for ~500 client companies and 2,000+ users. Delivered change requests, bug fixes and external API integrations. <a href="https://www.global-traceability.com/en/">global-traceability.com</a></li>
     <li>Small projects for German clients, including a shopping system in React and TypeScript.</li>
   </ul>
-  <p class="stack">Java EE, Spring, React, TypeScript</p>
-</div>
+</section>
 
-<h2>Selected personal projects</h2>
-<div class="item">
-  <div class="item-head"><h3>Tawaqo3: football match predictions (in progress)</h3></div>
-  <p><a href="https://tawaqo3.vercel.app/">tawaqo3.vercel.app</a>. Predicts Premier League outcomes with a weekly-refit statistical model plus an AI layer for injuries and lineups, and tracks accuracy against real results. Next.js, NestJS, TypeScript, Python, PostgreSQL, Redis, BullMQ.</p>
+<h2>Personal projects</h2>
+<div class="project flat">
+  <h3>Tawaqo3 <span>– football match predictions, in progress, <a href="https://tawaqo3.vercel.app/">tawaqo3.vercel.app</a></span></h3>
+  <ul><li>Predicts Premier League results with a weekly-refit statistical model plus an AI layer for injuries and lineups, and tracks its accuracy. Next.js, NestJS, Python, PostgreSQL, Redis.</li></ul>
 </div>
-<div class="item">
-  <div class="item-head"><h3>Tanaghom: physical therapy clinic app</h3></div>
-  <p>Offline desktop app for a real clinic: patient files, session notes and daily follow-ups for three doctors, with an encrypted database and a Windows installer. Electron, React, TypeScript, SQLite.</p>
+<div class="project flat">
+  <h3>Tanaghom <span>– physical therapy clinic app</span></h3>
+  <ul><li>Offline desktop app for a real clinic: patient files, session notes and daily follow-ups for three doctors, with an encrypted database. Electron, React, TypeScript, SQLite.</li></ul>
 </div>
 
 <div class="cols">
-  <div>
+  <section>
     <h2>Competitive programming</h2>
-    <ul class="plain">
-      <li>500+ problems solved; Codeforces peak: Specialist (1413)</li>
-      <li>ACM Egyptian Collegiate Programming Contest, 4 times; best 12th place (2015)</li>
-      <li>ACM ICPC volunteer since 2015</li>
+    <ul>
       <li>RoboCup 2016 World Finals, Leipzig (LeftEagle, 2D simulation): statistical defense algorithm in a 100,000+ line C++ codebase</li>
+      <li>ACM Egyptian Collegiate Programming Contest, 4 times; best 12th place (2015). ACM ICPC volunteer since 2015</li>
+      <li>500+ problems solved; Codeforces peak Specialist (1413), <a href="https://codeforces.com/profile/abdelhafiez8080">codeforces.com/profile/abdelhafiez8080</a></li>
     </ul>
-    <h2>Algorithms</h2>
-    <p style="margin:0">BFS, DFS, greedy, binary search, dynamic programming, disjoint set, Dijkstra, Bellman-Ford, Floyd-Warshall</p>
-    <h2>Languages</h2>
-    <p style="margin:0">Arabic (native), English</p>
-  </div>
-  <div>
-    <h2>AI-assisted development</h2>
-    <p style="margin:0">Claude Code, Codex, multi-agent workflows, LangChain, LangGraph, Claude skills, Matt Pocock's skills, MCP servers and internal context MCPs, VS Code</p>
+  </section>
+  <section>
     <h2>Education</h2>
-    <p style="margin:0"><strong>B.Sc. Computer Engineering</strong>, Arab Academy for Science, Technology and Maritime Transport, 2011 – 2016. GPA 3.46 / 4.0</p>
+    <p><strong>B.Sc. Computer Engineering</strong>, GPA 3.46 / 4.0, 2011 – 2016<br>Arab Academy for Science, Technology and Maritime Transport</p>
     <h2>Certificates</h2>
-    <p style="margin:0">Claude Code in Action, Anthropic (2026) · Hackathon 2024 and 2025, TrianglZ · RoboCup 2D Soccer Simulation (2016) · ACM Collegiate Programming Contest (2013, 2014, 2015)</p>
-  </div>
+    <ul>
+      <li>Claude Code in Action, Anthropic (2026)</li>
+      <li>TrianglZ Hackathon (2024, 2025)</li>
+      <li>RoboCup 2D Soccer Simulation (2016)</li>
+      <li>ACM Collegiate Programming Contest (2013, 2014, 2015)</li>
+    </ul>
+  </section>
 </div>
+</main>
 </body>
 </html>
