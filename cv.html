@@ -3,28 +3,43 @@
 <head>
 <meta charset="utf-8">
 <title>Ahmed Abdelhafiez · CV</title>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112..125,600..800&family=Public+Sans:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@700;800&family=Sofia+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-  @page { size: A4; margin: 11mm 13mm; }
+  /* Same palette and type as style.css */
+  :root {
+    --grass: #E6F4EA; --grass-light: #F0F9F2;
+    --green: #1B7A4A; --ink: #1F3A2C; --muted: #52695D; --line: #D5E5DA;
+    --display: "Sofia Sans Extra Condensed", "Arial Narrow", sans-serif;
+  }
+  @page { size: A4; margin: 0; }
   * { box-sizing: border-box; }
-  body { margin: 0; font-family: "Public Sans", sans-serif; font-size: 8.8pt; line-height: 1.38; color: #14213D; }
-  a { color: #2B59C3; text-decoration: none; }
-  h1, h2, h3 { font-family: "Archivo", sans-serif; font-stretch: 112%; margin: 0; }
-  header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2px solid #14213D; padding-bottom: 3mm; }
-  h1 { font-size: 24pt; font-weight: 800; font-stretch: 125%; line-height: 1; }
-  .title { margin: 1.5mm 0 0; font-family: "Archivo"; font-weight: 600; font-size: 11pt; color: #56667B; }
-  .links { text-align: right; font-size: 8.5pt; line-height: 1.55; }
-  h2 { font-size: 10.5pt; font-weight: 700; margin: 3.6mm 0 1.2mm; color: #2B59C3; }
-  .summary { margin: 3mm 0 0; }
+  body {
+    margin: 0 auto; padding: 0 13mm 7mm; width: 210mm;
+    font-family: "Sofia Sans", sans-serif; font-size: 9.1pt; line-height: 1.37; color: var(--ink);
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  a { color: var(--green); text-decoration: none; }
+  h1, h2, h3 { font-family: var(--display); font-weight: 800; line-height: 1.05; margin: 0; }
+  header {
+    display: flex; justify-content: space-between; align-items: center;
+    margin: 0 -13mm; padding: 6mm 13mm 5mm;
+    background: repeating-linear-gradient(90deg, var(--grass) 0 17.5mm, var(--grass-light) 17.5mm 35mm);
+  }
+  h1 { font-size: 36pt; line-height: 0.95; color: var(--green); }
+  .title { margin: 1.5mm 0 0; font-weight: 700; font-size: 11.5pt; }
+  .links { text-align: right; font-size: 8.8pt; line-height: 1.42; font-variant-ligatures: none; }
+  h2 { font-size: 14pt; margin: 3.5mm 0 1mm; color: var(--green); }
+  .summary { margin: 3.5mm 0 0; }
   .item { margin-bottom: 2.4mm; break-inside: avoid; }
-  .item-head { display: flex; justify-content: space-between; gap: 4mm; }
-  h3 { font-size: 9.5pt; font-weight: 700; }
-  .when { color: #56667B; white-space: nowrap; font-size: 8.5pt; }
+  .item-head { display: flex; justify-content: space-between; align-items: baseline; gap: 4mm; }
+  h3 { font-family: inherit; font-size: 10.5pt; font-weight: 700; line-height: 1.3; }
+  .when { color: var(--muted); white-space: nowrap; font-weight: 600; font-size: 9pt; }
   .item p { margin: 0.6mm 0 0; }
   .item ul { margin: 0.6mm 0 0; padding-left: 4mm; }
-  .item li { margin: 0; }
-  .stack { color: #56667B; font-size: 8.3pt; margin-top: 0.6mm !important; }
-  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 7mm; }
+  .item li { margin: 0 0 0.5mm; }
+  li::marker { color: var(--green); }
+  .stack { color: var(--muted); font-size: 8.8pt; margin-top: 0.6mm !important; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 8mm; margin-top: 3mm; border-top: 1px solid var(--line); }
   .plain { margin: 0; padding-left: 4mm; }
 </style>
 </head>
